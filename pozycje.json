@@ -1,1 +1,35 @@
-{}
+{
+ "original|ETH/USDT": {
+  "typ": "long",
+  "otwarta": "2026-12-17 23:38:27",
+  "wejscia": [
+   {
+    "cena": 1436.75,
+    "usd": 100.0,
+    "czas": "2026-12-17 23:38:27"
+   }
+  ]
+ },
+ "original|SOL/USDT": {
+  "typ": "long",
+  "otwarta": "2026-12-17 23:39:07",
+  "wejscia": [
+   {
+    "cena": 55.97,
+    "usd": 100.0,
+    "czas": "2026-12-17 23:39:07"
+   }
+  ]
+ },
+ "original|BTC/USDT": {
+  "typ": "long",
+  "otwarta": "2026-12-17 23:39:21",
+  "wejscia": [
+   {
+    "cena": 44677.4,
+    "usd": 100.0,
+    "czas": "2026-12-17 23:39:21"
+   }
+  ]
+ }
+}
